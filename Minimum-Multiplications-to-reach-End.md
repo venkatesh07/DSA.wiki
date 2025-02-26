@@ -1,8 +1,4 @@
-////////////
-////////////
-////////////
-////////////
-
+Minimum Multiplications to reach End
 
 class Pair{
     int first;
